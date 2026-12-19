@@ -6,7 +6,7 @@
         "useIgnoreFile": true
     },
     "files": {
-        "includes": [".vscode/**/*.json", "bucket/**/*.json"],
+        "includes": ["*.json", ".vscode/**/*.json", "bucket/**/*.json"],
         "ignoreUnknown": false
     },
     "formatter": {
