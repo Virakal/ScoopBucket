@@ -6,7 +6,7 @@
         "useIgnoreFile": true
     },
     "files": {
-        "includes": ["bucket/**/*.json"],
+        "includes": [".vscode/**/*.json", "bucket/**/*.json"],
         "ignoreUnknown": false
     },
     "formatter": {
@@ -26,5 +26,19 @@
                 "organizeImports": "on"
             }
         }
-    }
+    },
+    "overrides": [
+        {
+            "includes": [".vscode/**/*.json"],
+            "json": {
+                "parser": {
+                    "allowComments": true,
+                    "allowTrailingCommas": true
+                },
+                "formatter": {
+                    "trailingCommas": "all"
+                }
+            }
+        }
+    ]
 }
