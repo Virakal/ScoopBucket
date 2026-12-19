@@ -5,10 +5,16 @@ on:
     - cron: "20 */4 * * *"
 name: Excavator
 
+permissions:
+  contents: read
+
 jobs:
   excavate:
     name: Excavate
     runs-on: windows-latest
+    permissions:
+      contents: write
+      pull-requests: write
 
     steps:
       - uses: actions/checkout@main

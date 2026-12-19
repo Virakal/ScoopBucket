@@ -4,10 +4,17 @@ on:
 
 name: Pull Requests
 
+permissions:
+  contents: read
+
 jobs:
   pullRequestHandler:
     name: PullRequestHandler
     runs-on: windows-latest
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
 
     steps:
       - uses: actions/checkout@main
