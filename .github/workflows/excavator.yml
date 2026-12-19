@@ -12,6 +12,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@main
+        with:
+          persist-credentials: false
 
       - name: Excavate
         uses: ScoopInstaller/GithubActions@main

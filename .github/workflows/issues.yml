@@ -11,6 +11,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@main
+        with:
+          persist-credentials: false
 
       - name: IssueHandler
         uses: ScoopInstaller/GithubActions@main
