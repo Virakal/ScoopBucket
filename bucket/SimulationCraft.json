@@ -15,12 +15,7 @@
             "extract_dir": "simc-1210.01.73a372b-winarm64"
         }
     },
-    "shortcuts": [
-        [
-            "SimulationCraft.exe",
-            "SimulationCraft"
-        ]
-    ],
+    "shortcuts": [["SimulationCraft.exe", "SimulationCraft"]],
     "bin": "simc.exe",
     "checkver": {
         "script": [

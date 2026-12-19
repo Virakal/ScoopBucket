@@ -5,12 +5,7 @@
     "license": "None",
     "url": "https://github.com/Fr33dan/GPSaveConverter/releases/download/v.0.4.17/GPSaveConverter.exe",
     "hash": "2111a688aedaafa7da16223ab714b0799ce2124fdd81ce8394dcfc94880b9854",
-    "shortcuts": [
-        [
-            "GPSaveConverter.exe",
-            "Game Pass Save Converter"
-        ]
-    ],
+    "shortcuts": [["GPSaveConverter.exe", "Game Pass Save Converter"]],
     "checkver": {
         "github": "https://github.com/Fr33dan/GPSaveConverter",
         "regex": "v\\.(?<version>[\\d\\.]+)"

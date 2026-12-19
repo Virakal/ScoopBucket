@@ -5,12 +5,7 @@
     "license": "None",
     "url": "https://github.com/adamk33n3r/GoBorderless/releases/download/v1.5.0/GoBorderless.exe",
     "hash": "ad18ca7cc92ddb5f79cf93c2912316938b026ee550299685b30fc9d6664f5106",
-    "shortcuts": [
-        [
-            "GoBorderless.exe",
-            "GoBorderless"
-        ]
-    ],
+    "shortcuts": [["GoBorderless.exe", "GoBorderless"]],
     "checkver": {
         "github": "https://github.com/adamk33n3r/GoBorderless"
     },
