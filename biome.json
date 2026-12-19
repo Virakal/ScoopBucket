@@ -1,44 +1,44 @@
 {
-    "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
-    "vcs": {
-        "enabled": true,
-        "clientKind": "git",
-        "useIgnoreFile": true
-    },
-    "files": {
-        "includes": ["*.json", ".vscode/**/*.json", "bucket/**/*.json"],
-        "ignoreUnknown": false
-    },
-    "formatter": {
-        "enabled": true,
-        "useEditorconfig": true
-    },
-    "linter": {
-        "enabled": true,
-        "rules": {
-            "preset": "recommended"
+  "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": ["*.json", ".vscode/**/*.json", "bucket/**/*.json"],
+    "ignoreUnknown": false
+  },
+  "formatter": {
+    "enabled": true,
+    "useEditorconfig": true
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended"
+    }
+  },
+  "assist": {
+    "enabled": true,
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": [".vscode/**/*.json"],
+      "json": {
+        "parser": {
+          "allowComments": true,
+          "allowTrailingCommas": true
+        },
+        "formatter": {
+          "trailingCommas": "all"
         }
-    },
-    "assist": {
-        "enabled": true,
-        "actions": {
-            "source": {
-                "organizeImports": "on"
-            }
-        }
-    },
-    "overrides": [
-        {
-            "includes": [".vscode/**/*.json"],
-            "json": {
-                "parser": {
-                    "allowComments": true,
-                    "allowTrailingCommas": true
-                },
-                "formatter": {
-                    "trailingCommas": "all"
-                }
-            }
-        }
-    ]
+      }
+    }
+  ]
 }
