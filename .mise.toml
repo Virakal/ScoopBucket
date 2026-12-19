@@ -1,3 +1,4 @@
 [tools]
 hk = "latest"
 "npm:@biomejs/biome" = "2.6.11"
+"npm:markdownlint-cli" = "latest"

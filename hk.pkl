@@ -3,4 +3,5 @@ import "hk:/Builtins.pkl"
 
 steps {
   ["biome"] = Builtins.biome
+  ["markdown_lint"] = Builtins.markdown_lint
 }
