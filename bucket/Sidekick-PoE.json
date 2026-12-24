@@ -3,11 +3,11 @@
   "description": "The Sidekick project, a companion trade tool for Path of Exile and Path of Exile 2.",
   "homepage": "https://sidekick-poe.github.io",
   "license": "None",
-  "url": "https://github.com/Sidekick-Poe/Sidekick/releases/download/v2026.12.7/Sidekick-windows-web-x64-Portable.zip",
-  "hash": "sha256:4c42c95991943bfb16dc1ea5250749ae59ea696be6e8c967b9e0509b1bf699b1",
+  "url": "https://github.com/Sidekick-Poe/Sidekick/releases/download/v2026.12.7/Sidekick-windows-x64-Portable.zip",
+  "hash": "sha256:50a1a3c417f83c88c62e9e4781281f6b081d7d3904793baf1b4499b6f39ee995",
   "shortcuts": [["Sidekick.exe", "Sidekick"]],
   "checkver": "github",
   "autoupdate": {
-    "url": "https://github.com/Sidekick-Poe/Sidekick/releases/download/v$version/Sidekick-windows-web-x64-Portable.zip"
+    "url": "https://github.com/Sidekick-Poe/Sidekick/releases/download/v$version/Sidekick-windows-x64-Portable.zip"
   }
 }
