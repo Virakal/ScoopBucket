@@ -18,10 +18,7 @@
         "Move-Item \"$dir/ss/*\" $dir -Force",
         "Remove-Item \"$dir/ss\" -Recurse -Force"
     ],
-    "checkver": {
-        "github": "https://api.github.com/repos/Virakal/ss",
-        "regex": "v([\\d\\.\\-]+)\\.7z"
-    },
+    "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/Virakal/ss/releases/download/$version/ss-v$version.7z"
     }
