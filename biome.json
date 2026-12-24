@@ -6,13 +6,7 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": [
-      "*.json",
-      "**/*.md",
-      "**/*.{yaml,yml}",
-      ".vscode/**/*.json",
-      "bucket/**/*.json"
-    ],
+    "includes": ["*.json", "**/*.md", "**/*.{yaml,yml}", ".vscode/**/*.json"],
     "ignoreUnknown": false
   },
   "formatter": {

@@ -4,4 +4,8 @@ import "hk:/Builtins.pkl"
 steps {
   ["biome"] = Builtins.biome
   ["markdown_lint"] = Builtins.markdown_lint
+  ["scoop_json"] {
+    glob = List("bucket/**/*.json")
+    fix = "powershell -NoProfile -File bin/formatjson.ps1"
+  }
 }
